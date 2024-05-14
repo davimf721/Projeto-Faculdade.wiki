@@ -22,10 +22,10 @@ Esta Wiki contém documentação detalhada sobre cada componente do projeto, inc
 ## Arquivos do Projeto
 O projeto de Cadastro de Ferramentas é composto por diversos arquivos que desempenham funções específicas no sistema. Alguns dos principais arquivos incluem:
 
-- Main.java: Arquivo principal que inicia a aplicação e serve como ponto de entrada do sistema.
-- Ferramenta.java: Classe que representa uma ferramenta e seus atributos.
-- FerramentaDAO.java: Classe responsável por interagir com o banco de dados para realizar operações relacionadas às ferramentas.
-- Amigo.java: Classe que representa um amigo e seus atributos.
+- [Main.java](https://github.com/davimf721/Kelps-Project/wiki/Main.java): Arquivo principal que inicia a aplicação e serve como ponto de entrada do sistema.
+- [Ferramenta.java](https://github.com/davimf721/Kelps-Project/wiki/Ferramenta.java): Classe que representa uma ferramenta e seus atributos.
+- [FerramentaDAO.java](https://github.com/davimf721/Kelps-Project/wiki/FerramentaDAO.java): Classe responsável por interagir com o banco de dados para realizar operações relacionadas às ferramentas.
+- [Amigo.java](https://github.com/davimf721/Kelps-Project/wiki/Amigo.java): Classe que representa um amigo e seus atributos.
 - AmigoDAO.java: Classe responsável por interagir com o banco de dados para realizar operações relacionadas aos amigos.
 - Emprestimo.java: Classe que representa um empréstimo de ferramenta e seus atributos.
 - EmprestimoDAO.java: Classe responsável por interagir com o banco de dados para realizar operações relacionadas aos empréstimos.
