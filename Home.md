@@ -26,7 +26,7 @@ O projeto de Cadastro de Ferramentas é composto por diversos arquivos que desem
 - [Ferramenta.java](https://github.com/davimf721/Kelps-Project/wiki/Ferramenta.java): Classe que representa uma ferramenta e seus atributos.
 - [FerramentaDAO.java](https://github.com/davimf721/Kelps-Project/wiki/FerramentaDAO.java): Classe responsável por interagir com o banco de dados para realizar operações relacionadas às ferramentas.
 - [Amigo.java](https://github.com/davimf721/Kelps-Project/wiki/Amigo.java): Classe que representa um amigo e seus atributos.
-- AmigoDAO.java: Classe responsável por interagir com o banco de dados para realizar operações relacionadas aos amigos.
+- [AmigoDAO.java](https://github.com/davimf721/Kelps-Project/wiki/AmigoDAO.java): Classe responsável por interagir com o banco de dados para realizar operações relacionadas aos amigos.
 - Emprestimo.java: Classe que representa um empréstimo de ferramenta e seus atributos.
 - EmprestimoDAO.java: Classe responsável por interagir com o banco de dados para realizar operações relacionadas aos empréstimos.
 - MySQLConnection.java: Classe para estabelecer a conexão com o banco de dados MySQL.
